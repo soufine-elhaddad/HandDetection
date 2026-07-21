@@ -1,0 +1,26 @@
+# Environments
+venv/
+env/
+.venv/
+ENV/
+*.env
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data outputs & logs
+OutputFile.csv
+*.log
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS System Files
+.DS_Store
+Thumbs.db
