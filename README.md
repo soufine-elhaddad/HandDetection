@@ -18,7 +18,7 @@ This project implements a real-time sign language gesture recognition pipeline u
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/soufine-elhaddad/HandDetection.git
    cd HandDetection
    ```
 
